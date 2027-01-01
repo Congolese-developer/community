@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Congolese Developers</title>
+  <desc id="desc">Placeholder logo: a deep blue tile crossed by a yellow and red diagonal band, a yellow star and a code symbol.</desc>
+  <defs>
+    <clipPath id="tile">
+      <rect x="16" y="16" width="480" height="480" rx="112"/>
+    </clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B3D91"/>
+      <stop offset="1" stop-color="#061A40"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="16" y="16" width="480" height="480" fill="url(#bg)"/>
+    <polygon points="380,16 496,16 496,92 132,496 16,496 16,420" fill="#F7D618"/>
+    <polygon points="420,16 496,16 496,52 92,496 16,496 16,460" fill="#CE1021"/>
+  </g>
+  <polygon fill="#F7D618" points="128,72 142,114 186,114 151,140 164,182 128,156 92,182 105,140 70,114 114,114"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="226,262 168,320 226,378"/>
+    <polyline points="390,262 448,320 390,378"/>
+    <line x1="340" y1="232" x2="276" y2="408"/>
+  </g>
+</svg>
