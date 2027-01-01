@@ -99,7 +99,7 @@ Le guide complet, étape par étape, se trouve dans [CONTRIBUTING.md](../../CONT
 
 Il n'existe **pas encore de projet officiel** : c'est l'occasion de lancer le premier !
 
-🌱 **Pour coder tout de suite :** [rdc-provinces](../../projects/rdc-provinces/README.md), un petit
+🌱 **Pour coder tout de suite :** [rdc-provinces](https://github.com/Mudiambat13/rdc-provinces), un petit
 projet de démarrage sur les 26 provinces de la RDC (Python et JSON).
 
 **Initiatives proposées** (pas encore de dépôt ni de mainteneur) : systèmes de gestion de la
