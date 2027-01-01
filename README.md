@@ -279,6 +279,9 @@ We use [Conventional Commits](https://www.conventionalcommits.org/):
 The community is just getting started, so **there are no official projects yet** — this is
 your chance to found one.
 
+🌱 **Want to code right away?** Try [rdc-provinces](projects/rdc-provinces/README.md), a small
+starter project in this repository: the 26 provinces of the DRC in Python and JSON.
+
 The following areas are **proposed initiatives** that members have identified as
 high-impact for the DRC:
 
