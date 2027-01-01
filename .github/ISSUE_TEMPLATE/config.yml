@@ -1,18 +1,16 @@
 # Issue template chooser configuration
 # Docs: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository
 #
-# IMPORTANT: replace YOUR-ORG with the real GitHub organization name before publishing
-# (see docs/github-setup.md).
 
 blank_issues_enabled: false
 
 contact_links:
   - name: "💬 Ask a question"
-    url: https://github.com/YOUR-ORG/community/discussions/categories/help-support
+    url: https://github.com/Congolese-developer/community/discussions/categories/help-support
     about: Need help? Ask in the Help & Support category of GitHub Discussions.
   - name: "👋 Introduce yourself"
-    url: https://github.com/YOUR-ORG/community/discussions/categories/introductions
+    url: https://github.com/Congolese-developer/community/discussions/categories/introductions
     about: Say hello to the community in the Introductions category.
   - name: "💡 Discuss an idea"
-    url: https://github.com/YOUR-ORG/community/discussions/categories/ideas-proposals
+    url: https://github.com/Congolese-developer/community/discussions/categories/ideas-proposals
     about: Not ready for a formal proposal? Start a conversation in Ideas & Proposals.
