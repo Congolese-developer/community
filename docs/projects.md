@@ -44,9 +44,9 @@ projects and the process for creating new ones.
 
 ---
 
-## Starter project in this repository
+## Starter project
 
-[**rdc-provinces**](../projects/rdc-provinces/README.md): the 26 provinces of the DRC as a small
+[**rdc-provinces**](https://github.com/Mudiambat13/rdc-provinces): the 26 provinces of the DRC as a small
 Python library, command-line tool and JSON file. A good place for a first Pull Request. It is not
 yet an official project with its own repository.
 
